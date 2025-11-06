@@ -1,0 +1,69 @@
+<!doctype doctype>
+<html lang="vi">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solar System Explorer</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="/_sdk/element_sdk.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body>
+  <div id="canvas-container"></div>
+  <div id="info-panel">
+   <h2 id="planet-name">Chọn một hành tinh</h2>
+   <p id="planet-description">Nhấp vào một hành tinh để xem thông tin chi tiết</p>
+   <div id="planet-stats"></div>
+  </div>
+  <div id="legend">
+   <h3>Hệ Mặt Trời</h3>
+   <div class="legend-item">
+    <div class="legend-color" style="background: #fdb813;"></div><span>Mặt trời</span>
+   </div>
+   <div class="legend-item">
+    <div class="legend-color" style="background: #8c7853;"></div><span>Sao Thủy</span>
+   </div>
+   <div class="legend-item">
+    <div class="legend-color" style="background: #ffc649;"></div><span>Sao Kim</span>
+   </div>
+   <div class="legend-item">
+    <div class="legend-color" style="background: #4a90e2;"></div><span>Trái đất</span>
+   </div>
+   <div class="legend-item">
+    <div class="legend-color" style="background: #cccccc;"></div><span>Mặt trăng</span>
+   </div>
+   <div class="legend-item">
+    <div class="legend-color" style="background: #e27b58;"></div><span>Sao Hỏa</span>
+   </div>
+   <div class="legend-item">
+    <div class="legend-color" style="background: #d8ca9d;"></div><span>Sao Mộc</span>
+   </div>
+   <div class="legend-item">
+    <div class="legend-color" style="background: #fab27b;"></div><span>Sao Thổ</span>
+   </div>
+   <div class="legend-item">
+    <div class="legend-color" style="background: #4fd0e7;"></div><span>Sao Thiên Vương</span>
+   </div>
+   <div class="legend-item">
+    <div class="legend-color" style="background: #4b70dd;"></div><span>Sao Hải Vương</span>
+   </div>
+  </div>
+  <div id="gravity-panel">
+   <h3>Thông tin Lực hấp dẫn</h3>
+   <div class="gravity-info"><strong>Hành tinh được chọn:</strong> <span id="selected-planet">Chưa chọn</span>
+   </div>
+   <div class="gravity-info"><strong>Gia tốc trọng trường:</strong> <span class="gravity-value" id="gravity-value">-</span>
+   </div>
+   <div class="gravity-info"><strong>So với Trái đất:</strong> <span class="gravity-value" id="gravity-ratio">-</span>
+   </div>
+   <div class="gravity-info"><strong>Trọng lượng của bạn (70kg):</strong> <span class="gravity-value" id="weight-value">-</span>
+   </div>
+  </div>
+  <div id="controls"><button class="control-btn" id="pause-btn">⏸ Tạm dừng</button>
+   <div id="speed-control"><span>Tốc độ:</span> <input type="range" id="speed-slider" min="0" max="5" step="0.5" value="1"> <span id="speed-value">1x</span>
+   </div><button class="control-btn" id="reset-btn">🔄 Đặt lại</button>
+  </div>
+  <script type="module" src="script.js"></script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'99a5d876c1ff715e',t:'MTc2MjQ0NTI2NC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
